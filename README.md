@@ -1,2 +1,2 @@
-# wakatimeTest
-测试wakatime
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
